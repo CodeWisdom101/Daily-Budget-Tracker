@@ -1,0 +1,54 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f8;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+h1, h3 {
+  text-align: center;
+}
+
+.add-form, .search-bar, .transaction-list, .summary {
+  margin-top: 1rem;
+}
+
+.add-form input, .add-form button, .search-bar {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem;
+  border-bottom: 1px solid #eee;
+}
+
+.income {
+  color: green;
+}
+
+.expense {
+  color: red;
+}
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+header p {
+  font-size: 0.95rem;
+  color: #666;
+}
